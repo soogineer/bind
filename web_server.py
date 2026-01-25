@@ -21,7 +21,6 @@ class MiniHTTPServer:
             finally:
                 conn.close()
 
-    # Connection handler
     def handle_connection(self, conn: socket.socket):
         raw = conn.recv(8192)
         if not raw:
